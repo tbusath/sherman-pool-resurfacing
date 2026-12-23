@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thank-you.html
 
-Sitemap: https://tbusath.github.io/sherman-pool-resurfacing/sitemap.xml
+Sitemap: https://shermanpoolresurfacing.com/sitemap.xml
